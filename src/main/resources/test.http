@@ -1,0 +1,11 @@
+### Skapa en ny produkt
+POST http://localhost:8080/products
+Content-Type: application/json
+
+{
+  "name": "Books",
+  "price": 1200
+}
+
+### Hämta produkten med ID 1
+GET http://localhost:8080/products/8
